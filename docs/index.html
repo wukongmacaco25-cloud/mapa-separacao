@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+<meta name="theme-color" content="#171717" />
+<title>Mapa de Separação</title>
+<style>
+:root{--ink:#171717;--muted:#666;--line:#c9c9c9;--bg:#efefed;--paper:#fff;--soft:#f6f6f4;--ok:#2f6038;--warn:#755b21;font-family:"Segoe UI",Arial,sans-serif;color:var(--ink)}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--bg);font-size:14px;-webkit-text-size-adjust:100%}.top{position:sticky;top:0;z-index:20;background:#171717;color:#fff;padding:10px 16px;display:flex;align-items:center;justify-content:space-between;gap:14px}.brand{font-size:17px;font-weight:750;white-space:nowrap}.tabs{display:flex;gap:6px;overflow-x:auto;white-space:nowrap;scrollbar-width:none}.tabs::-webkit-scrollbar{display:none}.tabs button,.btn{min-height:42px;border:1px solid #333;background:#fff;color:#222;padding:9px 13px;cursor:pointer;font-weight:650;border-radius:3px}.tabs button{background:transparent;color:#ddd;border-color:#555}.tabs button.active{background:#fff;color:#171717}.wrap{max-width:1180px;margin:0 auto;padding:18px}.view{display:none}.view.active{display:block}.panel,.card,.report,.metric{background:var(--paper);border:1px solid var(--line)}.summary{display:flex;align-items:center;justify-content:space-between;gap:18px;padding:18px;background:#fff;border:1px solid var(--line);border-left:5px solid #171717;margin-bottom:12px}.summary h1{font-size:23px;margin:0 0 5px}.summary p{margin:0;color:#555;line-height:1.45}.summary-actions{display:flex;gap:8px;flex-wrap:wrap}.metrics{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;margin-bottom:12px}.metric{padding:13px}.metric b{display:block;font-size:26px;line-height:1}.metric span{display:block;color:#555;font-size:12px;margin-top:5px}.panel{padding:15px;margin-bottom:12px}.panel h2{font-size:16px;margin:0 0 10px}.muted{color:var(--muted);font-size:12px;line-height:1.45}.toolbar{display:flex;justify-content:space-between;gap:14px;align-items:center;margin-bottom:10px}.selection-note{font-size:12px;color:#555}.status{display:inline-block;font-size:10px;font-weight:700;padding:4px 7px;border:1px solid #777;background:#f4f4f4;white-space:nowrap}.status.ok{border-color:var(--ok);color:var(--ok);background:#f2f6f2}.status.other{color:#666}.table-scroll{width:100%;overflow-x:auto;-webkit-overflow-scrolling:touch;border:1px solid #e5e5e5}.orders-table,.data{width:100%;border-collapse:collapse;min-width:720px;background:#fff}.orders-table th,.orders-table td,.data th,.data td{border-bottom:1px solid #ddd;padding:8px;text-align:left;vertical-align:top}.orders-table th,.data th{font-size:11px;background:var(--soft);text-transform:uppercase;letter-spacing:.03em}.orders-table td:last-child,.data td:last-child{text-align:right}.orders-table tr.auto{background:#f4f8f4}.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(245px,1fr));gap:9px}.card h3{margin:0;padding:9px 10px;background:var(--soft);border-bottom:1px solid var(--line);font-size:13px}.card table{width:100%;border-collapse:collapse}.card th,.card td{padding:6px 7px;border-bottom:1px solid #e3e3e3;font-size:11px;text-align:left;vertical-align:top}.card td:last-child,.card th:last-child{text-align:right;white-space:nowrap}.result-banner{border-left:4px solid var(--ok);background:#f3f7f3;padding:12px 14px;margin-bottom:12px;display:flex;justify-content:space-between;gap:16px;align-items:center}.result-banner b{font-size:18px}.result-banner span{font-size:12px;color:#405b44}.qty{font-weight:800;white-space:nowrap}.composition{font-size:11px;color:#555}.columns{display:grid;grid-template-columns:1fr 1fr;gap:12px}.callout{border-left:3px solid var(--ok);background:#f6f8f5;padding:10px 12px;margin-top:10px;line-height:1.5}.flow{display:grid;grid-template-columns:1fr auto 1fr auto 1fr auto 1fr;gap:8px;align-items:stretch}.step{border:1px solid var(--line);background:var(--soft);padding:11px}.step b{display:block;margin-bottom:4px}.step small{color:#666;line-height:1.35}.arrow{display:grid;place-items:center;font-size:20px;color:#777}.report-scroll{width:100%;overflow-x:auto;-webkit-overflow-scrolling:touch}.report{padding:18px;min-width:850px}.report-head{display:flex;justify-content:space-between;border-bottom:2px solid #222;padding-bottom:7px;margin-bottom:8px}.report-title b{display:block;font-size:16px}.meta{font-size:11px;margin-bottom:8px}.meta-row{display:grid;gap:8px 24px;min-height:24px;align-items:baseline}.c2{grid-template-columns:repeat(2,1fr)}.c3{grid-template-columns:repeat(3,1fr)}.c4{grid-template-columns:repeat(4,1fr)}.line{display:inline-block;min-width:82px;border-bottom:1px solid #777;margin-left:5px;height:1em}.report .data{min-width:0}.report .data th,.report .data td{font-size:10px;padding:5px 6px}.report .data td:nth-last-child(1){font-size:12px}.top-actions{display:flex;gap:8px}.btn.primary{background:#171717;color:#fff}.btn.success{background:var(--ok);color:#fff;border-color:var(--ok)}
+@media(max-width:860px){.top{align-items:flex-start;flex-direction:column;padding:10px 12px}.tabs{width:100%;padding-bottom:2px}.tabs button{flex:0 0 auto}.wrap{padding:12px}.summary{align-items:stretch;flex-direction:column;padding:15px}.summary h1{font-size:20px}.summary-actions .btn{width:100%}.metrics{grid-template-columns:repeat(2,1fr)}.columns,.flow{grid-template-columns:1fr}.arrow{transform:rotate(90deg);height:18px}.toolbar{align-items:flex-start;flex-direction:column}.top-actions{width:100%}.top-actions .btn{flex:1}.panel{padding:12px}.report-scroll{margin:0 -12px;width:calc(100% + 24px);padding:0 12px}}
+@media(max-width:480px){body{font-size:13px}.brand{font-size:16px}.wrap{padding:9px}.metrics{grid-template-columns:1fr 1fr;gap:7px}.metric{padding:10px}.metric b{font-size:22px}.cards{grid-template-columns:1fr}.result-banner{align-items:flex-start;flex-direction:column}.summary{padding:12px}.summary h1{font-size:18px}.tabs button,.btn{min-height:44px}.panel{padding:10px}.table-scroll{margin:0 -10px;width:calc(100% + 20px);border-left:0;border-right:0}}
+@media print{body{background:#fff}.top,.no-print{display:none!important}.wrap{padding:0;max-width:none}.view{display:none!important}#mapa{display:block!important}.report-scroll{overflow:visible}.report{border:0;padding:0;min-width:0}.report .data tr{break-inside:avoid}.report .data thead{display:table-header-group}@page{size:A4;margin:10mm}}
+</style>
+</head>
+<body>
+<header class="top">
+  <div class="brand">Mapa de Separação</div>
+  <nav class="tabs" aria-label="Navegação">
+    <button class="active" data-tab="pedidos">Pedidos</button>
+    <button data-tab="consolidacao">Conferência</button>
+    <button data-tab="mapa">Mapa final</button>
+    <button data-tab="fluxo">Fluxo</button>
+  </nav>
+</header>
+<main class="wrap">
+  <section id="pedidos" class="view active">
+    <div class="summary">
+      <div><h1>Pedidos liberados</h1><p>O sistema identificou automaticamente cinco pedidos do mesmo cadastro em Brasília.</p></div>
+      <div class="summary-actions"><button class="btn primary" onclick="consolidateAndShow()">Gerar mapa</button></div>
+    </div>
+    <div class="metrics">
+      <div class="metric"><b id="allOrders">0</b><span>pedidos disponíveis</span></div>
+      <div class="metric"><b id="matchedOrders">0</b><span>mesmo cadastro</span></div>
+      <div class="metric"><b id="rawCount">0</b><span>linhas desses pedidos</span></div>
+      <div class="metric"><b id="uniqueCount">0</b><span>produtos no mapa</span></div>
+    </div>
+    <div class="panel">
+      <div class="toolbar"><div><h2 style="margin:0">Lista de pedidos</h2><div class="selection-note" id="groupLabel"></div></div><span class="status ok" id="autoStatus"></span></div>
+      <div class="table-scroll"><table class="orders-table"><thead><tr><th>Pedido</th><th>Cadastro</th><th>Destino</th><th>Status</th><th>Itens</th><th>Grupo</th></tr></thead><tbody id="orderList"></tbody></table></div>
+    </div>
+    <div class="panel"><h2>Pedidos que formarão o mapa</h2><div class="cards" id="orderCards"></div></div>
+  </section>
+
+  <section id="consolidacao" class="view">
+    <div class="result-banner"><div><b id="resultTitle">5 pedidos → 1 mapa</b></div><span id="consolidatedStatus">Pronto</span></div>
+    <div class="panel"><div class="toolbar"><h2 style="margin:0">Conferência</h2><span class="status ok">TOTAL ATUALIZADO</span></div><div class="table-scroll"><table class="data"><thead><tr><th>Código</th><th>Produto</th><th>Pedidos</th><th>Total</th></tr></thead><tbody id="consolidatedRows"></tbody></table></div><div class="callout"><b>Exemplo:</b> o produto 5265 aparece nos cinco pedidos e o mapa final apresenta apenas o total de <b>295 PT</b>.</div></div>
+  </section>
+
+  <section id="mapa" class="view">
+    <div class="toolbar no-print"><div><b>Mapa final</b></div><div class="top-actions"><button class="btn" onclick="showTab('consolidacao')">Conferir</button><button class="btn primary" onclick="window.print()">Imprimir</button></div></div>
+    <div class="report-scroll"><div class="report">
+      <div class="report-head"><div class="report-title"><b>Mapa de Separação</b></div></div>
+      <div class="meta"><div class="meta-row c3"><div><b>Carregamento:</b> 68908</div><div><b>Destino:</b> BRASILIA</div><div><b>Data Saída:</b> 01/09/2026</div></div><div class="meta-row c3"><div><b>Peso:</b> 1.504,20</div><div><b>Volume:</b> 56,60</div><div><b>Valor:</b><span class="line"></span></div></div><div class="meta-row c2"><div><b>Motorista:</b><span class="line"></span></div><div><b>Ajudante:</b><span class="line"></span></div></div><div class="meta-row c4"><div><b>Km saída:</b><span class="line"></span></div><div><b>Km chegada:</b><span class="line"></span></div><div><b>Abastecimento:</b><span class="line"></span></div><div><b>L Valor:</b><span class="line"></span></div></div></div>
+      <table class="data"><thead><tr><th>Mód.</th><th>Rua</th><th>Núm.</th><th>Apto.</th><th>Código</th><th>Produto</th><th>Embalagem</th><th>Unid.</th><th>Quantidade</th></tr></thead><tbody id="mapRows"></tbody></table>
+    </div></div>
+  </section>
+
+  <section id="fluxo" class="view">
+    <div class="panel"><h2>Funcionamento na prática</h2><div class="flow"><div class="step"><b>1. Pedido entra</b><small>O pedido já liberado aparece para carregamento.</small></div><div class="arrow">→</div><div class="step"><b>2. Cadastro é identificado</b><small>Pedidos do mesmo cliente/estabelecimento são relacionados automaticamente.</small></div><div class="arrow">→</div><div class="step"><b>3. Novo pedido chega</b><small>Se o cliente acrescentar itens depois, o novo pedido entra no mesmo conjunto.</small></div><div class="arrow">→</div><div class="step"><b>4. Mapa é atualizado</b><small>O operador recebe uma única lista com os totais atualizados.</small></div></div></div>
+    <div class="columns"><div class="panel"><h2>Primeiras mudanças</h2><p>Consolidar automaticamente pedidos relacionados ao mesmo cadastro, manter a origem para conferência e gerar uma única impressão para a separação.</p></div><div class="panel"><h2>Próxima etapa</h2><p>Entender como o ERP identifica cliente, estabelecimento, carregamento, peso, volume e novos pedidos para conectar a automação ao processo real.</p></div></div>
+  </section>
+</main>
+<script>
+const orders=[
+{n:'10421',customer:'BR-2048',destination:'BRASILIA',date:'01/09/2026',items:[['5265','ACAI COM LEITINHO 1,5 LT','POTE','PT',120],['5870','PIC MAIS CREME ABACAXI CX C/21','CX','CX',4],['4501','PT SORV 1.5 LT ABACAXI','POTE','PT',2],['5880','VILELA PREMIUM BRIGADEIRO 16X1','CX','CX',3]]},
+{n:'10422',customer:'BR-2048',destination:'BRASILIA',date:'01/09/2026',items:[['5265','ACAI COM LEITINHO 1,5 LT','POTE','PT',75],['5870','PIC MAIS CREME ABACAXI CX C/21','CX','CX',3],['5914','CONE VILELA BRIGADEIRO 16X1','CX','CX',2],['4505','PT SORV 1.5 LT FLOCOS','POTE','PT',4],['5880','VILELA PREMIUM BRIGADEIRO 16X1','CX','CX',2]]},
+{n:'10423',customer:'BR-2048',destination:'BRASILIA',date:'01/09/2026',items:[['5265','ACAI COM LEITINHO 1,5 LT','POTE','PT',50],['5870','PIC MAIS CREME ABACAXI CX C/21','CX','CX',2],['5914','CONE VILELA BRIGADEIRO 16X1','CX','CX',3],['4501','PT SORV 1.5 LT ABACAXI','POTE','PT',1],['4507','PT SORV 1.5 LT NAPOLITANO','POTE','PT',4]]},
+{n:'10424',customer:'BR-2048',destination:'BRASILIA',date:'01/09/2026',items:[['5265','ACAI COM LEITINHO 1,5 LT','POTE','PT',30],['5880','VILELA PREMIUM BRIGADEIRO 16X1','CX','CX',4],['4505','PT SORV 1.5 LT FLOCOS','POTE','PT',2],['4507','PT SORV 1.5 LT NAPOLITANO','POTE','PT',3],['8188','PIC ACAI COM LEITINHO CX/18','CX','CX',4]]},
+{n:'10425',customer:'BR-2048',destination:'BRASILIA',date:'01/09/2026',items:[['5265','ACAI COM LEITINHO 1,5 LT','POTE','PT',20],['5880','VILELA PREMIUM BRIGADEIRO 16X1','CX','CX',2],['5914','CONE VILELA BRIGADEIRO 16X1','CX','CX',3],['4501','PT SORV 1.5 LT ABACAXI','POTE','PT',3],['4507','PT SORV 1.5 LT NAPOLITANO','POTE','PT',5]]},
+{n:'10426',customer:'GO-7712',destination:'GOIANIA',date:'01/09/2026',items:[['5265','ACAI COM LEITINHO 1,5 LT','POTE','PT',15],['4501','PT SORV 1.5 LT ABACAXI','POTE','PT',2]]},
+{n:'10427',customer:'AN-3310',destination:'ANAPOLIS',date:'01/09/2026',items:[['5880','VILELA PREMIUM BRIGADEIRO 16X1','CX','CX',7],['4505','PT SORV 1.5 LT FLOCOS','POTE','PT',3]]}
+];
+function groupKey(o){return `${o.customer}|${o.destination}|${o.date}`}
+function findPrimaryGroup(){const groups=new Map();for(const o of orders){const k=groupKey(o);if(!groups.has(k))groups.set(k,[]);groups.get(k).push(o)}return [...groups.values()].sort((a,b)=>b.length-a.length)[0]}
+function itemKey(i){return [i[0],i[2],i[3]].join('|')}
+function consolidate(group){const map=new Map();for(const o of group){for(const i of o.items){const k=itemKey(i);if(!map.has(k))map.set(k,{code:i[0],name:i[1],pack:i[2],unit:i[3],total:0,origins:[]});const x=map.get(k);x.total+=i[4];x.origins.push({order:o.n,q:i[4]})}}return [...map.values()].sort((a,b)=>a.name.localeCompare(b.name,'pt-BR'))}
+const primaryGroup=findPrimaryGroup();
+function renderOrders(){const groupSet=new Set(primaryGroup.map(o=>o.n));const first=primaryGroup[0];document.getElementById('allOrders').textContent=orders.length;document.getElementById('matchedOrders').textContent=primaryGroup.length;document.getElementById('rawCount').textContent=primaryGroup.reduce((s,o)=>s+o.items.length,0);document.getElementById('groupLabel').textContent=`Cadastro ${first.customer} · ${first.destination}`;document.getElementById('autoStatus').textContent=`${primaryGroup.length} RELACIONADOS`;document.getElementById('orderList').innerHTML=orders.map(o=>`<tr class="${groupSet.has(o.n)?'auto':''}"><td><b>${o.n}</b></td><td>${o.customer}</td><td>${o.destination}</td><td><span class="status ok">LIBERADO</span></td><td>${o.items.length}</td><td>${groupSet.has(o.n)?'<span class="status ok">MESMO CADASTRO</span>':'<span class="status other">OUTRO CADASTRO</span>'}</td></tr>`).join('');document.getElementById('orderCards').innerHTML=primaryGroup.map(o=>`<div class="card"><h3>Pedido ${o.n}</h3><table><tr><th>Cód.</th><th>Produto</th><th>Qtd.</th></tr>${o.items.map(i=>`<tr><td>${i[0]}</td><td>${i[1]}</td><td>${i[4]} ${i[3]}</td></tr>`).join('')}</table></div>`).join('')}
+function renderConsolidated(){const c=consolidate(primaryGroup);document.getElementById('uniqueCount').textContent=c.length;document.getElementById('consolidatedRows').innerHTML=c.map(x=>`<tr><td>${x.code}</td><td>${x.name}</td><td class="composition">${x.origins.map(o=>`${o.order}: ${o.q}`).join(' + ')}</td><td class="qty">${x.total} ${x.unit}</td></tr>`).join('');document.getElementById('mapRows').innerHTML=c.map(x=>`<tr><td>1</td><td>1</td><td>1</td><td>1</td><td>${x.code}</td><td>${x.name}</td><td>${x.pack}</td><td>${x.unit}</td><td class="qty">${x.total}</td></tr>`).join('')}
+function showTab(id){document.querySelectorAll('.view').forEach(v=>v.classList.toggle('active',v.id===id));document.querySelectorAll('.tabs button').forEach(b=>b.classList.toggle('active',b.dataset.tab===id));window.scrollTo({top:0,behavior:'smooth'})}
+function consolidateAndShow(){renderConsolidated();document.getElementById('consolidatedStatus').textContent=`${primaryGroup.length} pedidos processados`;showTab('consolidacao')}
+document.querySelectorAll('.tabs button').forEach(b=>b.addEventListener('click',()=>showTab(b.dataset.tab)));renderOrders();renderConsolidated();
+</script>
+</body>
+</html>
